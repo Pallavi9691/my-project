@@ -1,0 +1,21 @@
+{
+  "kind": "collectionType",
+  "collectionName": "mathsections",
+  "info": {
+    "singularName": "mathsection",
+    "pluralName": "mathsections",
+    "displayName": "mathsection"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "section_name": {
+      "type": "string"
+    },
+    "longDescription": {
+      "type": "blocks"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "kind": "collectionType",
+  "collectionName": "mathcourses",
+  "info": {
+    "singularName": "mathcourse",
+    "pluralName": "mathcourses",
+    "displayName": "mathcourse"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "mathcourse": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::mathmodule.mathmodule"
+    }
+  }
+}
